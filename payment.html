@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment - VP Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">TOX STORE</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="topup.html">Top-Up</a></li>
+        <li><a href="payment.html">Payment</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Payment Section -->
+  <section class="payment">
+    <h2>Choose Your Payment Method</h2>
+
+    <!-- VP Summary -->
+    <div id="vpSummary" class="summary-box"></div>
+
+    <form id="paymentForm">
+      <div class="payment-methods">
+        <label>
+          <input type="radio" name="method" value="paypal" required>
+          <span class="method paypal">ABA</span>
+        </label>
+        <label>
+          <input type="radio" name="method" value="visa">
+          <span class="method visa">Visa / MasterCard</span>
+        </label>
+        <label>
+          <input type="radio" name="method" value="gcash">
+          <span class="method gcash">KH QR</span>
+        </label>
+      </div>
+
+      <input type="text" placeholder="Enter Riot ID (e.g., Player#1234)" required>
+      <button type="submit" class="btn"><a href="./1.jpg">Complete Payment</a></button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 VP Store. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

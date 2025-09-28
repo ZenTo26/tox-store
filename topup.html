@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Top-Up VP - VP Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">TOX STORE</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="topup.html">Top-Up</a></li>
+        <li><a href="payment.html">Payment</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Top-Up Section -->
+  <section class="topup">
+    <h2>Select Your VP Package</h2>
+    <div class="cards">
+      <div class="card" onclick="selectPackage(475)">
+        <h3>475 VP</h3>
+        <p class="free">Free First Time</p>
+      </div>
+      <div class="card" onclick="selectPackage(1000)">
+        <h3>1000 VP</h3>
+        <p>$10</p>
+      </div>
+      <div class="card" onclick="selectPackage(2050)">
+        <h3>2050 VP</h3>
+        <p>$20</p>
+      </div>
+      <div class="card" onclick="selectPackage(5350)">
+        <h3>5350 VP</h3>
+        <p>$50</p>
+      </div>
+    </div>
+    <a href="payment.html" class="btn">Go to Payment</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 VP Store. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+<style>
+    .free:hover{
+        transition: 1s;
+        color: #ff4655;
+        font-weight: bolder;
+        text-shadow: 0px 0px 5px #ff4655;
+}
+</style>
